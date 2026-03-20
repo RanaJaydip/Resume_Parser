@@ -1,0 +1,12 @@
+.venv/
+venv/
+
+__pycache__/
+*.pyc
+
+db.sqlite3
+
+.vscode/
+.idea/
+
+nltk_data/
